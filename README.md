@@ -8,6 +8,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
+| [0382-linked-list-random-node](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0382-linked-list-random-node/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -59,6 +60,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0263-ugly-number](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0263-ugly-number/) | Easy |
+| [0382-linked-list-random-node](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0382-linked-list-random-node/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0805-split-array-with-same-average](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0805-split-array-with-same-average/) | Hard |
@@ -325,4 +327,12 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0956-tallest-billboard](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0956-tallest-billboard/) | Hard |
+## Reservoir Sampling
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0382-linked-list-random-node](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0382-linked-list-random-node/) | Medium |
+## Randomized
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0382-linked-list-random-node](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0382-linked-list-random-node/) | Medium |
 <!---LeetCode Topics End-->

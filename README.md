@@ -105,6 +105,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
@@ -126,6 +127,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1929-concatenation-of-array](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1929-concatenation-of-array/) | Easy |
 | [3360-stone-removal-game](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3360-stone-removal-game/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -264,6 +266,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [1441-build-an-array-with-stack-operations](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Ordered Set
 | Problem Name | Difficulty |
 | ------- | ------- |

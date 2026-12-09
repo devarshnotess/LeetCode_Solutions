@@ -40,6 +40,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2035-partition-array-into-two-arrays-to-minimize-sum-difference/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2256-minimum-average-difference/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
@@ -104,6 +105,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | [1202-smallest-string-with-swaps](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2409-count-days-spent-together](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2409-count-days-spent-together/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
@@ -234,6 +236,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | [1202-smallest-string-with-swaps](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2747-count-zero-request-servers](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
@@ -406,4 +409,8 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2301-match-substring-after-replacement](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 <!---LeetCode Topics End-->

@@ -40,6 +40,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2035-partition-array-into-two-arrays-to-minimize-sum-difference/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2256-minimum-average-difference/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2747-count-zero-request-servers/) | Medium |
@@ -131,6 +132,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | [1441-build-an-array-with-stack-operations](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1929-concatenation-of-array](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1929-concatenation-of-array/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3360-stone-removal-game](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3360-stone-removal-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Depth-First Search
@@ -236,6 +238,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | [1202-smallest-string-with-swaps](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2747-count-zero-request-servers](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |

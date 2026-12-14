@@ -38,6 +38,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | [1882-process-tasks-using-servers](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [1929-concatenation-of-array](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1929-concatenation-of-array/) | Easy |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2035-partition-array-into-two-arrays-to-minimize-sum-difference/) | Hard |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -176,6 +177,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | ------- | ------- |
 | [1254-number-of-closed-islands](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 ## Dynamic Programming
@@ -187,6 +189,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | [1755-closest-subsequence-sum](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1755-closest-subsequence-sum/) | Hard |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2035-partition-array-into-two-arrays-to-minimize-sum-difference/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |

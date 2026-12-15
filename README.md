@@ -16,6 +16,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0200-number-of-islands](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
@@ -147,6 +148,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | [0104-maximum-depth-of-binary-tree](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0112-path-sum/) | Easy |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
+| [0200-number-of-islands](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0200-number-of-islands/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1254-number-of-closed-islands/) | Medium |
@@ -161,6 +163,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0112-path-sum/) | Easy |
+| [0200-number-of-islands](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0200-number-of-islands/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1254-number-of-closed-islands/) | Medium |
@@ -170,6 +173,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0200-number-of-islands](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0200-number-of-islands/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
@@ -178,6 +182,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0200-number-of-islands](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0200-number-of-islands/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |

@@ -37,6 +37,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | [1755-closest-subsequence-sum](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1755-closest-subsequence-sum/) | Hard |
 | [1882-process-tasks-using-servers](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [1929-concatenation-of-array](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1929-concatenation-of-array/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2035-partition-array-into-two-arrays-to-minimize-sum-difference/) | Hard |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
@@ -150,6 +151,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [3331-find-subtree-sizes-after-changes](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
@@ -163,6 +165,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
@@ -177,6 +180,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | ------- | ------- |
 | [1254-number-of-closed-islands](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |

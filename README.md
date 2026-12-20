@@ -44,6 +44,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2035-partition-array-into-two-arrays-to-minimize-sum-difference/) | Hard |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2256-minimum-average-difference](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -312,6 +313,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | ------- | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [1441-build-an-array-with-stack-operations](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Ordered Set
@@ -341,6 +343,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 ## Monotonic Queue
 | Problem Name | Difficulty |

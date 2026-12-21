@@ -120,6 +120,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | [1202-smallest-string-with-swaps](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2301-match-substring-after-replacement](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -214,6 +215,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1755-closest-subsequence-sum](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1755-closest-subsequence-sum/) | Hard |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2035-partition-array-into-two-arrays-to-minimize-sum-difference/) | Hard |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |

@@ -117,6 +117,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0828-count-unique-characters-of-all-substrings-of-a-given-string/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -212,6 +213,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0805-split-array-with-same-average](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0805-split-array-with-same-average/) | Hard |
+| [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0828-count-unique-characters-of-all-substrings-of-a-given-string/) | Hard |
 | [0956-tallest-billboard](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0956-tallest-billboard/) | Hard |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1755-closest-subsequence-sum](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1755-closest-subsequence-sum/) | Hard |
@@ -274,6 +276,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0645-set-mismatch](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0645-set-mismatch/) | Easy |
 | [0805-split-array-with-same-average](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0805-split-array-with-same-average/) | Hard |
+| [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0828-count-unique-characters-of-all-substrings-of-a-given-string/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |

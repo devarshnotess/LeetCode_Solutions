@@ -66,6 +66,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
+| [3842-toggle-light-bulbs](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3886-sum-of-sortable-integers/) | Hard |
@@ -107,6 +108,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | [2747-count-zero-request-servers](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3886-sum-of-sortable-integers](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3886-sum-of-sortable-integers/) | Hard |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Enumeration
@@ -156,6 +158,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | [2295-replace-elements-in-an-array](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3360-stone-removal-game](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3360-stone-removal-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -290,6 +293,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | [2747-count-zero-request-servers](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
+| [3842-toggle-light-bulbs](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3934-smallest-unique-subarray](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3934-smallest-unique-subarray/) | Hard |
 ## Sliding Window
 | Problem Name | Difficulty |

@@ -74,6 +74,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -376,6 +377,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | [2256-minimum-average-difference](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |

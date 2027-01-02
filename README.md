@@ -125,6 +125,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | ------- | ------- |
 | [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/0828-count-unique-characters-of-all-substrings-of-a-given-string/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
@@ -294,6 +295,7 @@ My Solutions to LeetCode problems in Python and C++, covering data Structures, a
 | [1202-smallest-string-with-swaps](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/devarshnotess/LeetCode_Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
